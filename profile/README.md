@@ -37,4 +37,4 @@ npx skills add scopedb/scopedb-skills --copy
 | [telescope](https://github.com/scopedb/telescope)           | OpenTelemetry Collector for logs, traces, and metrics  |
 | [scopeview](https://github.com/scopedb/scopeview)           | Chart library and CLI for metrics and trace waterfalls |
 
-Client SDKs are available for [TypeScript](https://github.com/scopedb/scopedb-js), [Go](https://github.com/scopedb/goscopedb), and [Rust](https://github.com/scopedb/scopedb-client).
+Client SDKs are available for [TypeScript](https://github.com/scopedb/scopedb-js), [Go](https://github.com/scopedb/goscopedb), [Rust](https://github.com/scopedb/scopedb-client), and [Python](https://github.com/scopedb/pyscopedb).
