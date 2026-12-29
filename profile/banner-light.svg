@@ -59,8 +59,8 @@
     </svg>
 
     <g font-weight="600" font-size="64" letter-spacing="-2.7">
-      <text x="64" y="182" fill="#19191F">All your raw data,</text>
-      <text x="64" y="252" fill="#B51C95">live and queryable.</text>
+      <text x="64" y="182" fill="#19191F">All your raw data.</text>
+      <text x="64" y="252" fill="#B51C95">Live and queryable.</text>
     </g>
 
     <g font-size="19" font-weight="400" letter-spacing="-0.15" fill="#6E5F76">

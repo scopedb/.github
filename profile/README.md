@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="/profile/banner-dark.png">
       <source media="(prefers-color-scheme: light)" srcset="/profile/banner-light.png">
-      <img alt="ScopeDB: All your raw data, live and queryable." src="/profile/banner-light.png" width="100%">
+      <img alt="ScopeDB: All your raw data. Live and queryable." src="/profile/banner-light.png" width="100%">
     </picture>
   </a>
 </p>
