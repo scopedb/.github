@@ -20,7 +20,7 @@
   <a href="https://www.scopedb.io/blog"><strong>Blog</strong></a>
 </p>
 
-An analytical database built on object storage. No forced sampling, no cold rehydration, no idle cluster tax.
+An analytical database built on object storage. No forced sampling. No cold rehydration. No idle cluster tax.
 
 ### ScopeDB Cloud
 
