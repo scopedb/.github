@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="/profile/banner-dark.png">
       <source media="(prefers-color-scheme: light)" srcset="/profile/banner-light.png">
-      <img alt="ScopeDB: Turn live events into real-time insights." src="/profile/banner-light.png" width="100%">
+      <img alt="ScopeDB: All your raw data. Live and queryable." src="/profile/banner-light.png" width="100%">
     </picture>
   </a>
 </p>
@@ -13,16 +13,18 @@
   <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
   <a href="https://console.scopedb.cloud/?signup"><strong>Start Free</strong></a>
   <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
-  <a href="https://www.scopedb.io/agent"><strong>Start with Your Agent</strong></a>
+  <a href="https://www.scopedb.io/agent"><strong>Connect Your Agent</strong></a>
   <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
   <a href="https://www.scopedb.io/docs"><strong>Docs</strong></a>
   <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
   <a href="https://www.scopedb.io/blog"><strong>Blog</strong></a>
 </p>
 
+An analytical database built on object storage. No forced sampling. No cold rehydration. No idle cluster tax.
+
 ### ScopeDB Cloud
 
-Create a free workspace in [ScopeDB Console](https://console.scopedb.cloud/?signup), or connect Claude Code, Codex, or Cursor with the [ScopeDB Agent Skill](https://github.com/scopedb/scopedb-skills):
+Create a free workspace in [ScopeDB Console](https://console.scopedb.cloud/?signup), or connect Claude, Cursor, Codex, or any MCP-compatible agent via [ScopeDB MCP](https://www.scopedb.io/agent) (`https://mcp.scopedb.cloud/mcp`). For local schema context and offline charts, pair it with the [ScopeDB Agent Skill](https://github.com/scopedb/scopedb-skills):
 
 ```sh
 npx skills add scopedb/scopedb-skills --copy
